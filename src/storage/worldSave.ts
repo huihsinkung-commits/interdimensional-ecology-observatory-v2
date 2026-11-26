@@ -2,7 +2,7 @@
 import type { WorldState } from '../types/world'
 import type { WorldEvent } from '../events/worldEvents'
 
-const SAVE_KEY = 'lumia-world-save-v1'
+const SAVE_KEY = 'lumia-world-save-v61'
 const SAVE_VERSION = 3
 
 export type NodeKind = 'auto' | 'manual' | 'safety'
