@@ -1,0 +1,132 @@
+{
+  "total": 10,
+  "passed": 10,
+  "failed": 0,
+  "results": [
+    {
+      "id": "P01",
+      "name": "無既有存檔",
+      "passed": true,
+      "detail": "正常建立新存檔，未產生不必要備份"
+    },
+    {
+      "id": "P02",
+      "name": "合法 V3 存檔更新",
+      "passed": true,
+      "detail": "合法存檔正常更新，未產生異常備份"
+    },
+    {
+      "id": "P03",
+      "name": "合法舊版存檔遷移",
+      "passed": true,
+      "detail": "V1、V2 合法存檔均成功遷移至 V3"
+    },
+    {
+      "id": "P04",
+      "name": "損毀 JSON 備份",
+      "passed": true,
+      "detail": "損毀 JSON 已完整備份，新存檔正常建立"
+    },
+    {
+      "id": "P05",
+      "name": "不合法族群資料備份",
+      "passed": true,
+      "detail": "不合法族群存檔已完整備份"
+    },
+    {
+      "id": "P06",
+      "name": "不支援的存檔版本",
+      "passed": true,
+      "detail": "未知版本存檔已保留完整原始資料"
+    },
+    {
+      "id": "P07",
+      "name": "多次備份資料獨立性",
+      "passed": true,
+      "detail": "三次同時間備份均獨立保存，清除遊戲後仍保留"
+    },
+    {
+      "id": "P08",
+      "name": "備份空間不足",
+      "passed": true,
+      "detail": "模擬備份寫入失敗，原始存檔未遭覆蓋"
+    },
+    {
+      "id": "P09",
+      "name": "備份內容驗證失敗",
+      "passed": true,
+      "detail": "備份內容不一致時停止寫入，原始存檔完整保留"
+    },
+    {
+      "id": "P10",
+      "name": "新存檔資料不合法",
+      "passed": true,
+      "detail": "拒絕不合法的新存檔，保留原有合法資料"
+    }
+  ],
+  "warnings": [
+    "世界存檔讀取失敗 SyntaxError: Unexpected end of JSON input",
+    "世界存檔讀取失敗 SyntaxError: Unexpected end of JSON input",
+    "異常存檔已備份 lumia-world-save-v1-invalid-backup-1795703098863",
+    "世界存檔版本或資料格式不相容",
+    "世界存檔版本或資料格式不相容",
+    "異常存檔已備份 lumia-world-save-v1-invalid-backup-1795703098864",
+    "世界存檔版本或資料格式不相容",
+    "世界存檔版本或資料格式不相容",
+    "異常存檔已備份 lumia-world-save-v1-invalid-backup-1795703098864",
+    "世界存檔讀取失敗 SyntaxError: Unexpected token 'I', \"INVALID_A\" is not valid JSON",
+    "異常存檔已備份 lumia-world-save-v1-invalid-backup-123456789",
+    "世界存檔讀取失敗 SyntaxError: Unexpected token 'I', \"INVALID_B\" is not valid JSON",
+    "異常存檔已備份 lumia-world-save-v1-invalid-backup-123456789-1",
+    "世界存檔讀取失敗 SyntaxError: Unexpected token 'I', \"INVALID_C\" is not valid JSON",
+    "異常存檔已備份 lumia-world-save-v1-invalid-backup-123456789-2",
+    "世界存檔讀取失敗 SyntaxError: Unexpected token 'I', \"INVALID_QUOTA_TEST\" is not valid JSON",
+    "平行世界存檔寫入失敗，停止本次保存 Error: 模擬儲存空間不足",
+    "世界存檔讀取失敗 SyntaxError: Unexpected token 'I', \"INVALID_IN\"... is not valid JSON",
+    "平行世界存檔寫入失敗，停止本次保存 Error: 異常存檔備份驗證失敗",
+    "新存檔資料不合法，停止寫入"
+  ],
+  "isolatedStorage": true,
+  "sourceUnchanged": true,
+  "sourceHashes": {
+    "src/storage/worldSave.ts": "da1c5ad12969a6f1d977c2483350db2d4a0de4503de72d24eb55b6f0fce40a2a",
+    "AGENTS.md": "37bcb0d4df20cd89e3f3d1632f9a8a8bd8ea3fe880579961badfe0bfdbc1c7a9",
+    "src/types/world.ts": "f0fe6ee73071b88a3010937f4de3b24ec7f04eb8f58fa6a4ca780cc2cc4bd5b3",
+    "src/events/worldEvents.ts": "9ceeab9a17ffce0ec12795fdae93a2d40daa14510aaef005463ea34452bd5a31",
+    "src/fusion/worldFusion.ts": "31d0a9af713461fb6d8d954c087a8ca75efa7c1d3c6154465e818d41f8de5d36",
+    "src/visualization/islandVisualState.ts": "712972791f541e3e107f71621a8e9df7d9b74fa59d10e9f0b7e61d9d36ae1477",
+    "src/simulation/plantEngine.ts": "77b62bc0c5b4b3ccaf4382e529051b6beaa325926d6638413dcb2fc3bc871011",
+    "src/simulation/comparisonEngine.ts": "2a10b8023804582fd77243697033097a4670b669bc869427ba64ebd1a9e67a28",
+    "src/simulation/worldEngine.ts": "77819b6b25620b1c8841afe6e264b98b6f6a694204e3b13f3318165a2e942b0c",
+    "src/simulation/balanceParameters.ts": "8a85812c19aa08a2a79121391e5aed1d3e12c73b3021475ccdab99f338c6513e",
+    "src/simulation/researchEngine.ts": "8b39ba591343e0f47024bd4eade614b7b6afe0717982426d383ea8a5a0bef699",
+    "src/simulation/evolutionEngine.ts": "bba1090116548435221057e66f167df438f006d23f771effc37a4aa2ddc02b6f",
+    "src/simulation/ecosystemEngine.ts": "87cac0d3335ff0f8195353d50b5c29d4b8200670d43df1b5792de2710505cd75",
+    "src/data/initialWorld.ts": "50d1c69b5515f46a265c2011288dc29e243d4eed776d14402132e7d09024faae",
+    "src/data/plantData.ts": "baf6173e35bca4ba419ebce770073baa9e91a5e93f7d9f2860e03662a5b295a2",
+    "src/App.tsx": "f574010bdfd045c445206054106378e578d0dc1599f03d8beb82cfba7153b176",
+    "src/main.tsx": "6e9e5807fcbd48b75a96db5cbef36c996262196be42e6d4760dc86babbe61ad2",
+    "src/context/WorldContext.tsx": "da1d86911627031c9cf0ea67d99b6835863b82a4854d7da71df28efe60ed1f8b",
+    "src/components/FusionResearchManager.tsx": "e302d897f79fd3e215b31447c4283bb5a0c7299b9cbfc3a6f4be9ab84d373310",
+    "src/components/MicroWorldExplorer.tsx": "6fa7b9fd3ce1cf36f27dad0139995b58c5ead32363ef3dc6c9cb1062a52f664d",
+    "src/components/ResearchReportCenter.tsx": "fe19e89f1dbd34bdd8c133c98850f4293eb8f9757a11e08d68fddf98aac9d12c",
+    "src/components/PlantObservatory.tsx": "9a7c98c6d1b3fd4234e2cda457d4d567c83d40fbe9fcd169670a68da1a91b9dd",
+    "src/components/ParallelWorldManager.tsx": "f10ad191c4175ed236dccb9ff80c42a2ec01193264c5b7eeba16ab0dd686bb1f",
+    "src/components/ResearchArchive.tsx": "08be24eeb2550d9761ec2a45c66e4d57e11eeaa8b5a08345f46b9f52f783e269",
+    "src/components/WorldDecisionPanel.tsx": "56ba62f46cf9555c23c8c11aee2fbf243917e0c00d155013ce9cfee9f9340f98",
+    "src/components/CreatureEncyclopedia.tsx": "23a4a5544753d3c284c8023121611091e1df3c1c81dc37d4c30ea972a970d8f3",
+    "src/components/LumiaIsland.tsx": "377e166cd26680b4e4e44f7594a0695a46cdb0c16c482d9050bf57afdb446c9a",
+    "src/components/WorldControls.tsx": "2ffcc4c8b1b3602895e5b81e706b2a1850ce2ee57b16df60b1098e9fb24c9a86",
+    "src/components/HistoryManager.tsx": "d80a08d58356b63d21998d68b9d7c8e37f9a8aeb8b27bedab9195a26a9f8e6a1",
+    "src/components/WorldInterventionEffect.tsx": "1bfc7bd2a9cdafa8207affb3ff1e45cf52147525b403e799d27b10b871d8446c",
+    "src/components/WorldComparison.tsx": "669f1904f20e85870a9ea85706dff60ccd85c532bf98d121b56bfe24426e57ab",
+    "src/components/AnomalyExplorer.tsx": "36c26efab0152542f2905bcad4e54ed95c5bae538a5ab5a502d284da0f8d84cf",
+    "src/components/CivilizationObservatory.tsx": "fa806d62c540940aa80773f1668b90b32c6f52db980bcd113ae7970c7ffc4ccf",
+    "src/components/WorldEventPanel.tsx": "c74703b29ed66e968eb34a09b9e05c6314e388fae96a20a5ca5ef0b9bea3cef1",
+    "src/components/GameNavigation.tsx": "758b66bf5c0f5180fa04c1a25a5732c0ced21042ad0990a3d7c642c889295564"
+  },
+  "version": "V6.1",
+  "timestamp": "20261126_142458_758339",
+  "aiAssistance": "ChatGPT",
+  "passRate": 100.0
+}

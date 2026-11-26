@@ -1,0 +1,244 @@
+{
+  "version": "V6.1",
+  "timestamp": "20261126_150502_780994",
+  "deploymentStrategy": "Independent Repository",
+  "originalRepository": "interdimensional-ecology-observatory",
+  "newRepository": "interdimensional-ecology-observatory-v2",
+  "originalBase": "/interdimensional-ecology-observatory/",
+  "newBase": "/interdimensional-ecology-observatory-v2/",
+  "agentsComplete": true,
+  "agentsSections": [
+    {
+      "number": 1,
+      "title": "專案定位"
+    },
+    {
+      "number": 2,
+      "title": "技術架構"
+    },
+    {
+      "number": 3,
+      "title": "專案主要結構"
+    },
+    {
+      "number": 4,
+      "title": "遊戲主要區域"
+    },
+    {
+      "number": 5,
+      "title": "AI 協作原則"
+    },
+    {
+      "number": 6,
+      "title": "開發與測試"
+    },
+    {
+      "number": 7,
+      "title": "GitHub Pages"
+    },
+    {
+      "number": 8,
+      "title": "AI 參與揭露"
+    },
+    {
+      "number": 9,
+      "title": "後續開發方向"
+    },
+    {
+      "number": 10,
+      "title": "異界植物研究所擴充規則"
+    },
+    {
+      "number": 11,
+      "title": "植物族群演化規則"
+    },
+    {
+      "number": 12,
+      "title": "食物鏈與生態循環規則"
+    },
+    {
+      "number": 13,
+      "title": "物種適應與演化規則"
+    },
+    {
+      "number": 14,
+      "title": "物種差異化演化規則 V4.1"
+    },
+    {
+      "number": 15,
+      "title": "平行世界演化比較規則 V5"
+    },
+    {
+      "number": 16,
+      "title": "歷史研究分析與研究報告規則 V6"
+    },
+    {
+      "number": 17,
+      "title": "生態平衡與長期演化規則 V6.1"
+    },
+    {
+      "number": 18,
+      "title": "存檔驗證與資料相容性規則"
+    },
+    {
+      "number": 19,
+      "title": "異常存檔備份與自動存檔保護"
+    }
+  ],
+  "coreFilesComplete": true,
+  "coreFiles": [
+    {
+      "file": "AGENTS.md",
+      "exists": true,
+      "sha256": "37bcb0d4df20cd89e3f3d1632f9a8a8bd8ea3fe880579961badfe0bfdbc1c7a9"
+    },
+    {
+      "file": "package.json",
+      "exists": true,
+      "sha256": "c52d2f36e64c67281a46b9a1d314fba5e83f2073e81ca3b6f0ba7d3ce085a5c9"
+    },
+    {
+      "file": "vite.config.ts",
+      "exists": true,
+      "sha256": "7cf4af060e2231bf627edbc28388269dd686c14e81e0cad68e0ef20953b39fae"
+    },
+    {
+      "file": "src/App.tsx",
+      "exists": true,
+      "sha256": "f574010bdfd045c445206054106378e578d0dc1599f03d8beb82cfba7153b176"
+    },
+    {
+      "file": "src/types/world.ts",
+      "exists": true,
+      "sha256": "f0fe6ee73071b88a3010937f4de3b24ec7f04eb8f58fa6a4ca780cc2cc4bd5b3"
+    },
+    {
+      "file": "src/context/WorldContext.tsx",
+      "exists": true,
+      "sha256": "da1d86911627031c9cf0ea67d99b6835863b82a4854d7da71df28efe60ed1f8b"
+    },
+    {
+      "file": "src/storage/worldSave.ts",
+      "exists": true,
+      "sha256": "da1c5ad12969a6f1d977c2483350db2d4a0de4503de72d24eb55b6f0fce40a2a"
+    },
+    {
+      "file": "src/data/plantData.ts",
+      "exists": true,
+      "sha256": "baf6173e35bca4ba419ebce770073baa9e91a5e93f7d9f2860e03662a5b295a2"
+    },
+    {
+      "file": "src/data/initialWorld.ts",
+      "exists": true,
+      "sha256": "50d1c69b5515f46a265c2011288dc29e243d4eed776d14402132e7d09024faae"
+    },
+    {
+      "file": "src/simulation/worldEngine.ts",
+      "exists": true,
+      "sha256": "77819b6b25620b1c8841afe6e264b98b6f6a694204e3b13f3318165a2e942b0c"
+    },
+    {
+      "file": "src/simulation/plantEngine.ts",
+      "exists": true,
+      "sha256": "77b62bc0c5b4b3ccaf4382e529051b6beaa325926d6638413dcb2fc3bc871011"
+    },
+    {
+      "file": "src/simulation/ecosystemEngine.ts",
+      "exists": true,
+      "sha256": "87cac0d3335ff0f8195353d50b5c29d4b8200670d43df1b5792de2710505cd75"
+    },
+    {
+      "file": "src/simulation/evolutionEngine.ts",
+      "exists": true,
+      "sha256": "bba1090116548435221057e66f167df438f006d23f771effc37a4aa2ddc02b6f"
+    },
+    {
+      "file": "src/simulation/comparisonEngine.ts",
+      "exists": true,
+      "sha256": "2a10b8023804582fd77243697033097a4670b669bc869427ba64ebd1a9e67a28"
+    },
+    {
+      "file": "src/simulation/researchEngine.ts",
+      "exists": true,
+      "sha256": "8b39ba591343e0f47024bd4eade614b7b6afe0717982426d383ea8a5a0bef699"
+    },
+    {
+      "file": "src/simulation/balanceParameters.ts",
+      "exists": true,
+      "sha256": "8a85812c19aa08a2a79121391e5aed1d3e12c73b3021475ccdab99f338c6513e"
+    },
+    {
+      "file": "src/components/PlantObservatory.tsx",
+      "exists": true,
+      "sha256": "9a7c98c6d1b3fd4234e2cda457d4d567c83d40fbe9fcd169670a68da1a91b9dd"
+    },
+    {
+      "file": "src/components/PlantObservatory.css",
+      "exists": true,
+      "sha256": "7a0b7eeddc59f486b6df825fb5e7a30f1d58dffffc4e95dc988c16ad23de9c63"
+    },
+    {
+      "file": "src/components/WorldComparison.tsx",
+      "exists": true,
+      "sha256": "669f1904f20e85870a9ea85706dff60ccd85c532bf98d121b56bfe24426e57ab"
+    },
+    {
+      "file": "src/components/WorldComparison.css",
+      "exists": true,
+      "sha256": "4a2d368264db16be21a6c962d181eb6bf57fae1950fc4fd45f93c006af1f42d5"
+    },
+    {
+      "file": "src/components/ResearchReportCenter.tsx",
+      "exists": true,
+      "sha256": "fe19e89f1dbd34bdd8c133c98850f4293eb8f9757a11e08d68fddf98aac9d12c"
+    },
+    {
+      "file": "src/components/ResearchReportCenter.css",
+      "exists": true,
+      "sha256": "c411112ec4d5ff4c307dd4057d28983d33f12ef76f8266d9f268d097835047ae"
+    },
+    {
+      "file": "src/fusion/worldFusion.ts",
+      "exists": true,
+      "sha256": "31d0a9af713461fb6d8d954c087a8ca75efa7c1d3c6154465e818d41f8de5d36"
+    }
+  ],
+  "evidenceComplete": true,
+  "evidenceFiles": [
+    {
+      "file": "V61_long_term_test.json",
+      "exists": true,
+      "validJSON": true
+    },
+    {
+      "file": "V61_extreme_environment_test.json",
+      "exists": true,
+      "validJSON": true
+    },
+    {
+      "file": "V61_save_compatibility_test.json",
+      "exists": true,
+      "validJSON": true
+    },
+    {
+      "file": "V61_save_regression_comparison.json",
+      "exists": true,
+      "validJSON": true
+    },
+    {
+      "file": "V61_invalid_save_protection_test.json",
+      "exists": true,
+      "validJSON": true
+    }
+  ],
+  "gitAvailable": false,
+  "gitBranch": null,
+  "gitStatus": null,
+  "workflows": [
+    "deploy.yml"
+  ],
+  "buildPassed": true,
+  "distExists": true,
+  "remoteModified": false,
+  "aiAssistance": "ChatGPT"
+}

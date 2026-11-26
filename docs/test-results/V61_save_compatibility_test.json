@@ -1,0 +1,115 @@
+{
+  "version": "V6.1",
+  "saveVersion": 3,
+  "total": 16,
+  "passed": 16,
+  "failed": 0,
+  "results": [
+    {
+      "id": "T01",
+      "name": "V1 舊版存檔遷移",
+      "passed": true,
+      "detail": "成功轌換為單一主世界"
+    },
+    {
+      "id": "T02",
+      "name": "V2 舊版存檔遷移",
+      "passed": true,
+      "detail": "成功保留世界、事件及歷史節點"
+    },
+    {
+      "id": "T03",
+      "name": "V3 平行世界存檔",
+      "passed": true,
+      "detail": "完整保留入個世界及作用中世界"
+    },
+    {
+      "id": "T04",
+      "name": "舊版植物資料相容性",
+      "passed": true,
+      "detail": "成功取得5種植物，共705濠"
+    },
+    {
+      "id": "T05",
+      "name": "舊版演化資料相容性",
+      "passed": true,
+      "detail": "五種生物皆取得專屬初始能力"
+    },
+    {
+      "id": "T06",
+      "name": "V4 至 V4.1 演化資料轌換",
+      "passed": true,
+      "detail": {
+        "modelVersion": 2,
+        "coldResistance": 60,
+        "heatResistance": 25,
+        "droughtResistance": 25,
+        "foodEfficiency": 55,
+        "adaptability": 100,
+        "experience": 110
+      }
+    },
+    {
+      "id": "T07",
+      "name": "演化資料重複遷移檢查",
+      "passed": true,
+      "detail": "連續轌換10次，數值保持一致"
+    },
+    {
+      "id": "T08",
+      "name": "世界原始資料保護",
+      "passed": true,
+      "detail": "世界日期、環境、資源及人口完斕保留"
+    },
+    {
+      "id": "T09",
+      "name": "歷史節點舂未記錄資料",
+      "passed": true,
+      "detail": "未記錄資料保持範失，歷史節點未改寫"
+    },
+    {
+      "id": "T10",
+      "name": "平行世界資料獨立性",
+      "passed": true,
+      "detail": "世界A演化不影響世界B"
+    },
+    {
+      "id": "T11",
+      "name": "舊版世界繠續演化",
+      "passed": true,
+      "detail": "舊版世界成功繠續演化30天"
+    },
+    {
+      "id": "T12",
+      "name": "新版存檔保存與重新讀取",
+      "passed": true,
+      "detail": "新版存檔完整保存及重新讀取"
+    },
+    {
+      "id": "T13",
+      "name": "損毀 JSON 與錯誤版本",
+      "passed": true,
+      "detail": "四種異常存檔均被拒絕"
+    },
+    {
+      "id": "T14",
+      "name": "不合法族群數值檢查",
+      "passed": true,
+      "detail": "六種負數及小數族群皆被拒絕"
+    },
+    {
+      "id": "T15",
+      "name": "不合法演化資料檢查",
+      "passed": true,
+      "detail": "四種異常演化資料皆被拒絕"
+    },
+    {
+      "id": "T16",
+      "name": "模擬儲存空間隔離",
+      "passed": true,
+      "detail": "測試使用 Node.js 獨立記憵體儲存空間"
+    }
+  ],
+  "runtimeWarnings": "世界存檔讀取失敗 SyntaxError: Expected property name or '}' in JSON at position 1 (line 1 column 2)\n    at JSON.parse (<anonymous>)\n    at loadParallelSave (file:///content/interdimensional-ecology-observatory/src/storage/worldSave.ts:253:34)\n    at file:///content/interdimensional-ecology-observatory/save_retest_0ppwki1_.ts:561:7\n    at test (file:///content/interdimensional-ecology-observatory/save_retest_0ppwki1_.ts:161:20)\n    at file:///content/interdimensional-ecology-observatory/save_retest_0ppwki1_.ts:547:1\n    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)\n    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)\n    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n世界存檔版本或資料格式不相容\n",
+  "timestamp": "20261126_141327_435442"
+}

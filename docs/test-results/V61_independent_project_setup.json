@@ -1,0 +1,22 @@
+{
+  "version": "V6.1",
+  "timestamp": "2026-11-26T15:10:18.785735",
+  "sourceProject": "/content/interdimensional-ecology-observatory",
+  "newProject": "/content/interdimensional-ecology-observatory-v2",
+  "newRepository": "https://github.com/huihsinkung-commits/interdimensional-ecology-observatory-v2.git",
+  "newBase": "/interdimensional-ecology-observatory-v2/",
+  "sourceUnchanged": true,
+  "sourceFilesVerified": 59,
+  "copiedEvidence": [
+    "V61_long_term_test.json",
+    "V61_extreme_environment_test.json",
+    "V61_save_compatibility_test.json",
+    "V61_save_regression_comparison.json",
+    "V61_invalid_save_protection_test.json",
+    "V61_independent_predeployment_check.json"
+  ],
+  "buildPassed": true,
+  "deploymentPathVerified": true,
+  "remoteModified": false,
+  "aiAssistance": "ChatGPT"
+}
